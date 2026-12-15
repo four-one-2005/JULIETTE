@@ -112,9 +112,10 @@ window.INVITACION_CONFIG = {
     volumen: 0.85,
   },
 
-  // --- PIE DE PÁGINA (BOTÓN PARA COTIZAR POR WHATSAPP) ---
+  // --- PIE DE PÁGINA (DEDICATORIA Y BOTÓN PARA COTIZAR POR WHATSAPP) ---
   footer: {
-    texto: '✨ ¿Quieres una invitación así? Cotiza aquí',
+    dedicatoria: 'Un detallito hecho con mucho cariño por su tío Samir Oliva 🎁🤠',
+    texto: '✨ ¿Te gustó esta invitación? Cotiza aquí',
     whatsappNumero: '59178063455',
     mensaje: '¡Hola! ✨ Vi esta invitación digital y me gustaría cotizar una para mi evento.',
   },

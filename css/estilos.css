@@ -1152,8 +1152,18 @@ footer {
   position: relative;
   z-index: 3;
   text-align: center;
-  padding: 4px 16px 24px;
+  padding: 4px 16px 28px;
   margin-top: -120px;
+}
+
+.footer-credit {
+  max-width: 340px;
+  margin: 0 auto 12px;
+  color: var(--brownd);
+  font-size: 13.5px;
+  font-weight: 800;
+  line-height: 1.45;
+  text-shadow: 0 1px 0 rgba(255, 248, 238, 0.85);
 }
 
 footer a {

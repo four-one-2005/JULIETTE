@@ -122,8 +122,13 @@
   $('despMensaje').textContent = cfg.despedida.mensaje;
   $('despNombre').textContent = cfg.nombre;
 
+  const footerDedicatoria = $('footerDedicatoria');
   const footerLink = $('footerLink');
   if (cfg.footer) {
+    if (footerDedicatoria) {
+      footerDedicatoria.textContent = cfg.footer.dedicatoria || '';
+      footerDedicatoria.hidden = !cfg.footer.dedicatoria;
+    }
     footerLink.textContent = cfg.footer.texto;
     footerLink.href = `https://wa.me/${cfg.footer.whatsappNumero}?text=${encodeURIComponent(cfg.footer.mensaje || '')}`;
   }
