@@ -95,7 +95,7 @@ window.INVITACION_CONFIG = {
     placeholderNombre: 'Ej.: Familia Mercado',
     // Número con código de país SIN el signo + ni espacios (ej. Bolivia 591XXXXXXXX, México 52XXXXXXXXXX)
     whatsappNumero: '59177621266',
-    mostrarSelectorPersonas: true,
+    mostrarSelectorPersonas: false,
     mostrarGoogleCalendar: true,
   },
 
