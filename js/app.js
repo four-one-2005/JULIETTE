@@ -130,7 +130,11 @@
       footerDedicatoria.hidden = !cfg.footer.dedicatoria;
     }
     footerLink.textContent = cfg.footer.texto;
-    footerLink.href = `https://wa.me/${cfg.footer.whatsappNumero}?text=${encodeURIComponent(cfg.footer.mensaje || '')}`;
+    const pageUrl = /^https?:$/i.test(window.location.protocol)
+      ? `${window.location.origin}${window.location.pathname}`
+      : (cfg.footer.urlReferencia || '');
+    const footerMsg = (cfg.footer.mensaje || '').replace(/\{URL\}/g, pageUrl).trim();
+    footerLink.href = `https://wa.me/${cfg.footer.whatsappNumero}?text=${encodeURIComponent(footerMsg)}`;
   }
 
   /* =========================================================
