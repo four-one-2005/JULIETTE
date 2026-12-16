@@ -118,6 +118,6 @@ window.INVITACION_CONFIG = {
     texto: '✨ ¿Te gustó esta invitación? Cotiza aquí',
     whatsappNumero: '59178063455',
     urlReferencia: 'https://four-one-2005.github.io/JULIETTE/',
-    mensaje: '¡Hola Samir! ✨ Vi la invitación digital de "Mi Primer Añito · Juliette" 🤠 y me encantó. Me gustaría cotizar una parecida para mi evento.\n\nReferencia: {URL}',
+    mensaje: '¡Hola! ✨ Vi la invitación digital de "Mi Primer Añito · Juliette" 🤠 y me encantó. Me gustaría cotizar una parecida para mi evento.\n\nReferencia: {URL}',
   },
 };
