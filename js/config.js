@@ -112,9 +112,8 @@ window.INVITACION_CONFIG = {
     volumen: 0.85,
   },
 
-  // --- PIE DE PÁGINA (DEDICATORIA Y BOTÓN PARA COTIZAR POR WHATSAPP) ---
+  // --- PIE DE PÁGINA (BOTÓN PARA COTIZAR POR WHATSAPP) ---
   footer: {
-    dedicatoria: 'Un detallito hecho con mucho cariño por su tío Samir Oliva 🎁🤠',
     texto: '✨ ¿Te gustó esta invitación? Cotiza aquí',
     whatsappNumero: '59178063455',
     urlReferencia: 'https://four-one-2005.github.io/JULIETTE/',

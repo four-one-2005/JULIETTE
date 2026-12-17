@@ -122,13 +122,8 @@
   $('despMensaje').textContent = cfg.despedida.mensaje;
   $('despNombre').textContent = cfg.nombre;
 
-  const footerDedicatoria = $('footerDedicatoria');
   const footerLink = $('footerLink');
   if (cfg.footer) {
-    if (footerDedicatoria) {
-      footerDedicatoria.textContent = cfg.footer.dedicatoria || '';
-      footerDedicatoria.hidden = !cfg.footer.dedicatoria;
-    }
     footerLink.textContent = cfg.footer.texto;
     const pageUrl = /^https?:$/i.test(window.location.protocol)
       ? `${window.location.origin}${window.location.pathname}`
